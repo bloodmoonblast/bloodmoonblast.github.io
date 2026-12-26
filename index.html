@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>血月狂猎 · Bloodmoon Blast</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b0813;color:#ffeccc;font-family:system-ui,"Microsoft YaHei",sans-serif}
+main{position:relative;isolation:isolate;overflow:hidden;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:44px 12px;background:radial-gradient(ellipse at 50% 35%,#9b1e38 0%,#491128 27%,transparent 60%),linear-gradient(#100b1a,#310f26 53%,#9c2738 81%,#140916)}
+main::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 3px,#08031016 3px 4px)}
+section{text-align:center;padding-bottom:5vh}
+.sky{display:block;width:min(96vw,700px,90vh);margin:0 auto -1.7%;overflow:visible}
+.land{position:absolute;z-index:-1;bottom:0;left:50%;transform:translateX(-50%);height:clamp(220px,41vh,600px);width:max(100%,940px)}
+h1{font:bold clamp(43px,min(13.5vw,12vh),124px)/1.2 "STSong","Songti SC","SimSun",serif;letter-spacing:.09em;text-indent:.09em;margin:0;color:#fff0d0;text-shadow:0 .035em #de8a52,0 .075em #99172e,0 .11em #470b22,0 10px 25px #180210}
+p{margin:1.45rem 0 0;font:bold clamp(13px,min(3.75vw,2.7vh),28px)/1.35 Georgia,serif;letter-spacing:.25em;text-indent:.25em;color:#ffbd82;text-shadow:0 2px 6px #200716}
+small{display:flex;align-items:center;justify-content:center;gap:20px;letter-spacing:.26em;font-size:clamp(14px,2vw,17px);margin-top:clamp(38px,7vh,78px);text-shadow:0 2px 6px #080310}
+small:before,small:after{content:"";width:clamp(38px,9vw,90px);height:1px;background:linear-gradient(90deg,transparent,#f48957);box-shadow:5px 0 8px #d22a34}
+small:after{transform:scaleX(-1)}
+@media(max-width:650px){.land{height:31vh;width:154%}section{padding-bottom:12vh}}
+@media(max-height:520px){main{padding:16px 12px}.land{height:38vh}.sky{width:65vh}section{padding:0}small{margin-top:20px}p{margin-top:12px}}
+</style>
+</head>
+<body>
+<main>
+<svg class="land" viewBox="0 0 960 240" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+ <path id="fir" d="M0 0L-9 29L-4 26L-15 49L-7 45L-20 70L-9 66L-25 91L-3 82V100H3V82L25 91L9 66L20 70L7 45L15 49L4 26L9 29Z"/>
+ <g id="wood"><use href="#fir" transform="translate(0 12) scale(.75)"/><use href="#fir" x="29"/><use href="#fir" transform="translate(55 17) scale(.8)"/><use href="#fir" transform="translate(79 33) scale(.7)"/></g>
+ <g id="spire"><path d="M0 0L-9 40H-6V94H6V40H9Z"/><path stroke="#e96849" stroke-width="2" d="M0 47v6M0 59v4"/></g>
+</defs>
+<path fill="#381126" d="M0 35L80 70L99 64L213 122L250 114L321 153L355 149L455 194L517 169L541 173L672 109L701 116L799 55L841 73L960 18V240H0Z"/>
+<g fill="#200c1e">
+<path d="M0 70L150 92L206 127L248 124L301 161L510 216L665 161L735 138L783 92L837 79L860 89L960 43V240H0Z"/>
+<use href="#spire" transform="translate(791 27) scale(.84)"/><use href="#spire" x="816" y="0"/><use href="#spire" transform="translate(842 38) scale(.7)"/>
+<path d="M782 101V73L798 61L802 65L815 47L838 72V100Z"/>
+<use href="#wood" transform="translate(105 67) scale(.8)"/><use href="#wood" transform="translate(225 101) scale(.65)"/><use href="#wood" transform="translate(684 104) scale(.55)"/>
+</g>
+<g fill="#0b0813">
+<use href="#wood" transform="translate(0 8) scale(1.6)"/><use href="#wood" transform="translate(146 96) scale(.98)"/><use href="#wood" transform="translate(233 143) scale(.72)"/>
+<use href="#wood" transform="translate(695 139) scale(.82)"/><use href="#wood" transform="translate(763 109) scale(.94)"/><use href="#wood" transform="translate(835 35) scale(1.58)"/>
+<path d="M0 83L85 121L170 154L236 180L323 201L400 208L456 224L507 226L565 208L650 203L761 175L830 139L960 92V240H0Z"/>
+</g></svg>
+<section>
+<svg class="sky" viewBox="0 0 640 248" aria-hidden="true">
+<defs>
+ <linearGradient id="fire" x2="0" y2="1"><stop stop-color="#ffb16d"/><stop offset=".32" stop-color="#ff5443"/><stop offset=".82" stop-color="#d91138"/><stop offset="1" stop-color="#8b0d2c"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ff3529" stop-opacity=".85"/><stop offset="1" stop-color="#ef1f44" stop-opacity="0"/></radialGradient>
+ <path id="bat" d="M0 0Q-8 -9 -22 -7Q-16 -5 -15 2Q-6 -1 0 10Q6 -1 15 2Q16 -5 22 -7Q8 -9 0 0Z"/>
+ <path id="star" d="M0 -6L1 -1L5 0L1 1L0 6L-1 1L-5 0L-1 -1Z"/>
+</defs>
+<circle cx="320" cy="121" r="195" fill="url(#glow)"/>
+<circle cx="320" cy="121" r="105" fill="url(#fire)" stroke="#ff7253" stroke-width="2"/>
+<g fill="#ab1234" opacity=".28"><circle cx="364" cy="76" r="27"/><circle cx="331" cy="54" r="10"/><circle cx="257" cy="103" r="18"/><circle cx="278" cy="143" r="35"/><circle cx="342" cy="145" r="12"/></g>
+<path fill="#58112a" d="M31 154H296L244 147L207 147L189 138L172 138L146 125L134 126L114 140L80 142Z M340 183L393 178H425L454 167L484 166L519 150L532 156L559 158L570 169L633 183Z"/>
+<path fill="#89132e" d="M100 167H245L131 164Z M389 194H566L494 189L443 191Z"/>
+<g fill="#1e0a1b"><use href="#bat" transform="translate(377 104) rotate(-16) scale(1.12)"/><use href="#bat" transform="translate(437 49) rotate(12) scale(.66)"/><use href="#bat" transform="translate(472 88) rotate(-13) scale(.5)"/><use href="#bat" transform="translate(198 89) rotate(16) scale(.7)"/></g>
+<g fill="#ffaf75"><use href="#star" x="154" y="49"/><use href="#star" x="513" y="117"/><use href="#star" x="122" y="202"/><use href="#star" x="577" y="44"/><use href="#star" x="63" y="89"/><circle cx="184" cy="18" r="1.8"/><circle cx="537" cy="68" r="2"/><circle cx="81" cy="115" r="1.7"/></g>
+</svg>
+<h1>血月狂猎</h1>
+<p lang="en">BLOODMOON BLAST</p>
+<small>官网筹备中</small>
+</section>
+</main>
+</body>
+</html>
